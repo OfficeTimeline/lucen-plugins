@@ -1,0 +1,11 @@
+{
+  "name": "lucen-track",
+  "version": "0.1.0",
+  "description": "Track time entries, manage timers, search projects and todos, and generate reports with Lucen Track.",
+  "author": {
+    "name": "Lucen Software",
+    "url": "https://lucensoftware.com"
+  },
+  "homepage": "https://lucensoftware.com",
+  "keywords": ["time-tracking", "timer", "lucen-track", "productivity", "reporting"]
+}

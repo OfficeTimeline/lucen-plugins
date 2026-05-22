@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "lucen-track": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://track-api.lucensoftware.com/mcp"
+      ]
+    }
+  }
+}
