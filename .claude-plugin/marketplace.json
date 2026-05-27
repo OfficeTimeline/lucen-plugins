@@ -13,7 +13,7 @@
       "name": "lucen-track",
       "source": "./plugins/lucen-track",
       "description": "Track time, manage timers, search projects and todos, and generate reports with Lucen Track.",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "category": "productivity",
       "tags": ["time-tracking", "timer", "productivity", "reporting"],
       "author": {
